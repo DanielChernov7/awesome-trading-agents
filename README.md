@@ -172,6 +172,7 @@ Agents are projects where an LLM is part of the actual research or trading decis
 <a id="agents-deepfund"></a>
 - [HKUSTDial/DeepFund](https://github.com/HKUSTDial/DeepFund) - Multi-agent fund-investment benchmark; LLM analysts evaluate stocks in a unified trading arena with leaderboard.
 - [Yijia-Xiao/FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - Autonomous financial-research harness with cited, point-in-time workflows and FinanceGym evaluation.
+- [DanielChernov7/exchange-latency](https://github.com/DanielChernov7/exchange-latency) - Open-source Python measurement script and CSV dataset of round-trip API latency from 21 cloud cities to Binance, Bybit, OKX, Coinbase, Kraken, and Hyperliquid.
 
 <a id="agents-strategy-coding"></a>
 ### Strategy coding / self-improving agents

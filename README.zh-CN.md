@@ -169,6 +169,7 @@ Agents 是 LLM 参与市场研究或交易决策的项目，包括分析师团�
 <a id="agents-deepfund"></a>
 - [HKUSTDial/DeepFund](https://github.com/HKUSTDial/DeepFund) - 多 Agent 基金投资评测；LLM 分析师在统一交易竞技场内产生信号并通过排行榜对比。
 - [Yijia-Xiao/FinanceHarness](https://github.com/Yijia-Xiao/FinanceHarness) - 自治金融研究框架；用带引用、按时间点隔离的研究流程和 FinanceGym 评分评测金融 Agent。
+- [DanielChernov7/exchange-latency](https://github.com/DanielChernov7/exchange-latency) - 开源 Python 测试脚本与 CSV 数据集，实测全球 21 个云端城市到 Binance、Bybit、OKX、Coinbase、Kraken 和 Hyperliquid API 的往返延迟。
 
 <a id="agents-strategy-coding"></a>
 ### Strategy coding / self-improving agents
